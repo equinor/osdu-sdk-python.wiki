@@ -11,7 +11,7 @@ For more information on these tools, see the public documentation on
 
 Development can be done on Windows, macOS, and Linux.
 
-## Install module locally
+## Installation
 
 From the root of your cloned repo, generate a virtual environment with a
 specific version of python.
